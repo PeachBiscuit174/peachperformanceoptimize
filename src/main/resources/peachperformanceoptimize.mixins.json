@@ -3,12 +3,10 @@
 	"package": "de.peachbiscuit174.peachperformanceoptimize.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"client": [
-		"PlayerTabOverlayMixin"
+		"PlayerTabOverlayMixin",
+		"FramerateLimitTrackerMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
-	},
-	"overwrites": {
-		"requireAnnotations": true
 	}
 }

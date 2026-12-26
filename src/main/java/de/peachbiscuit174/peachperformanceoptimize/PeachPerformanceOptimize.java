@@ -22,7 +22,6 @@ public class PeachPerformanceOptimize implements ClientModInitializer {
 		// Proceed with mild caution.
 
 		PeachConfig.load();
-		LOGGER.info("Tablisten-Cache aktiv: {}", PeachConfig.cacheTabList);
 	}
 
 	public static Identifier id(String path) {

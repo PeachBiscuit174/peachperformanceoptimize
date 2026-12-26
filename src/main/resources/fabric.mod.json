@@ -2,25 +2,23 @@
 	"schemaVersion": 1,
 	"id": "peachperformanceoptimize",
 	"version": "${version}",
-	"name": "PeachPerformanceOptimize",
-	"description": "Ergänzende Performance-Optimierungen für den Client.",
-	"authors": [
-		"peachbiscuit174"
-	],
+	"name": "Peach Performance Optimize",
+	"description": "Client-side performance optimizations and display refresh rate frame limiting.",
+	"authors": ["PeachBiscuit174"],
 	"license": "CC0-1.0",
 	"icon": "assets/peachperformanceoptimize/icon.png",
 	"environment": "client",
 	"entrypoints": {
-		"client": [
-			"de.peachbiscuit174.peachperformanceoptimize.PeachPerformanceOptimize"
-		]
+		"client": ["de.peachbiscuit174.peachperformanceoptimize.PeachPerformanceOptimize"],
+		"modmenu": ["de.peachbiscuit174.peachperformanceoptimize.PeachModMenu"]
 	},
-	"mixins": [
-		"peachperformanceoptimize.mixins.json"
-	],
+	"mixins": ["peachperformanceoptimize.mixins.json"],
 	"depends": {
 		"fabricloader": ">=0.20.1",
 		"minecraft": "1.21.11",
 		"java": ">=21"
+	},
+	"suggests": {
+		"modmenu": "*"
 	}
 }

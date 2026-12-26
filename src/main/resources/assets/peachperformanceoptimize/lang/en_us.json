@@ -1,0 +1,7 @@
+{
+	"peachperformanceoptimize.config.title": "Peach Performance Optimize",
+	"peachperformanceoptimize.config.cache_tab_list": "Cache player list",
+	"peachperformanceoptimize.config.cache_tab_list.tooltip": "Refresh player list data at most every 250 milliseconds.",
+	"peachperformanceoptimize.config.limit_fps": "Limit FPS to monitor refresh rate",
+	"peachperformanceoptimize.config.limit_fps.tooltip": "Cap the active frame limit to the detected monitor refresh rate."
+}

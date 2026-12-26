@@ -1,0 +1,7 @@
+{
+	"peachperformanceoptimize.config.title": "Peach Performance Optimize",
+	"peachperformanceoptimize.config.cache_tab_list": "Spielerliste zwischenspeichern",
+	"peachperformanceoptimize.config.cache_tab_list.tooltip": "Spielerdaten höchstens alle 250 Millisekunden aktualisieren.",
+	"peachperformanceoptimize.config.limit_fps": "FPS auf Bildschirmfrequenz begrenzen",
+	"peachperformanceoptimize.config.limit_fps.tooltip": "Das aktive FPS-Limit auf die erkannte Bildschirmfrequenz begrenzen."
+}
