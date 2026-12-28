@@ -5,7 +5,7 @@
 	"name": "Peach Performance Optimize",
 	"description": "Client-side performance optimizations and display refresh rate frame limiting.",
 	"authors": ["PeachBiscuit174"],
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/peachperformanceoptimize/icon.png",
 	"environment": "client",
 	"entrypoints": {
